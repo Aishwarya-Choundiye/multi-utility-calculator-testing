@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="33" passed="33" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-21T20:55:38 IST" name="Suite" finished-at="2026-05-21T21:00:42 IST" duration-ms="304084">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T20:55:38 IST" name="Test" finished-at="2026-05-21T21:00:42 IST" duration-ms="304084">
+      <class name="com.calculator.automation.calculator.net_testing.Set_up">
+        <test-method is-config="true" signature="launching_Website()[pri:0, instance:com.calculator.automation.calculator.net_testing.Set_up@6a78afa0]" started-at="2026-05-21T20:55:32 IST" name="launching_Website" finished-at="2026-05-21T20:55:38 IST" duration-ms="5516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launching_Website -->
+        <test-method signature="status_of_website()[pri:0, instance:com.calculator.automation.calculator.net_testing.Set_up@6a78afa0]" started-at="2026-05-21T20:55:38 IST" name="status_of_website" finished-at="2026-05-21T20:55:38 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- status_of_website -->
+        <test-method is-config="true" signature="close_browser()[pri:0, instance:com.calculator.automation.calculator.net_testing.Set_up@6a78afa0]" started-at="2026-05-21T21:00:42 IST" name="close_browser" finished-at="2026-05-21T21:00:42 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close_browser -->
+      </class> <!-- com.calculator.automation.calculator.net_testing.Set_up -->
+      <class name="com.calculator.automation.calculator.net_testing.calculators_links">
+        <test-method signature="cal_link()[pri:0, instance:com.calculator.automation.calculator.net_testing.calculators_links@139982de]" started-at="2026-05-21T20:58:25 IST" name="cal_link" finished-at="2026-05-21T21:00:27 IST" duration-ms="122424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cal_link -->
+        <test-method signature="status_of_website()[pri:0, instance:com.calculator.automation.calculator.net_testing.calculators_links@139982de]" started-at="2026-05-21T21:00:27 IST" name="status_of_website" finished-at="2026-05-21T21:00:27 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- status_of_website -->
+      </class> <!-- com.calculator.automation.calculator.net_testing.calculators_links -->
+      <class name="com.calculator.automation.calculator.net_testing.footer">
+        <test-method signature="footer_links()[pri:0, instance:com.calculator.automation.calculator.net_testing.footer@682b2fa]" started-at="2026-05-21T21:00:27 IST" name="footer_links" finished-at="2026-05-21T21:00:41 IST" duration-ms="13241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- footer_links -->
+        <test-method signature="status_of_website()[pri:0, instance:com.calculator.automation.calculator.net_testing.footer@682b2fa]" started-at="2026-05-21T21:00:41 IST" name="status_of_website" finished-at="2026-05-21T21:00:41 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- status_of_website -->
+      </class> <!-- com.calculator.automation.calculator.net_testing.footer -->
+      <class name="com.calculator.automation.calculator.net_testing.Arithmetic_Calculations">
+        <test-method signature="status_of_website()[pri:0, instance:com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e]" started-at="2026-05-21T20:55:38 IST" name="status_of_website" finished-at="2026-05-21T20:55:38 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- status_of_website -->
+        <test-method signature="plus()[pri:1, instance:com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e]" started-at="2026-05-21T20:55:38 IST" name="plus" finished-at="2026-05-21T20:55:43 IST" duration-ms="5680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- plus -->
+        <test-method signature="minus_op()[pri:2, instance:com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e]" started-at="2026-05-21T20:55:43 IST" name="minus_op" finished-at="2026-05-21T20:55:52 IST" duration-ms="9106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- minus_op -->
+        <test-method signature="multiply_op()[pri:3, instance:com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e]" started-at="2026-05-21T20:55:52 IST" name="multiply_op" finished-at="2026-05-21T20:56:08 IST" duration-ms="15079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiply_op -->
+        <test-method signature="division()[pri:4, instance:com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e]" started-at="2026-05-21T20:56:08 IST" name="division" finished-at="2026-05-21T20:56:22 IST" duration-ms="14118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- division -->
+      </class> <!-- com.calculator.automation.calculator.net_testing.Arithmetic_Calculations -->
+      <class name="com.calculator.automation.calculator.net_testing.search_and_signin">
+        <test-method is-config="true" signature="searchbutton()[pri:0, instance:com.calculator.automation.calculator.net_testing.search_and_signin@217ed35e]" started-at="2026-05-21T21:00:41 IST" name="searchbutton" finished-at="2026-05-21T21:00:41 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchbutton -->
+        <test-method signature="status_of_website()[pri:0, instance:com.calculator.automation.calculator.net_testing.search_and_signin@217ed35e]" started-at="2026-05-21T21:00:41 IST" name="status_of_website" finished-at="2026-05-21T21:00:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- status_of_website -->
+        <test-method is-config="true" signature="sign()[pri:0, instance:com.calculator.automation.calculator.net_testing.search_and_signin@217ed35e]" started-at="2026-05-21T21:00:41 IST" name="sign" finished-at="2026-05-21T21:00:42 IST" duration-ms="768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sign -->
+      </class> <!-- com.calculator.automation.calculator.net_testing.search_and_signin -->
+      <class name="com.calculator.automation.calculator.net_testing.Trignometric_Calculations">
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:22 IST" name="clearcal" finished-at="2026-05-21T20:56:23 IST" duration-ms="1108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="sin_30()[pri:-5, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:23 IST" name="sin_30" finished-at="2026-05-21T20:56:28 IST" duration-ms="5698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sin_30 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:28 IST" name="clearcal" finished-at="2026-05-21T20:56:30 IST" duration-ms="1112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="cos_45()[pri:-4, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:30 IST" name="cos_45" finished-at="2026-05-21T20:56:35 IST" duration-ms="5673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cos_45 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:35 IST" name="clearcal" finished-at="2026-05-21T20:56:36 IST" duration-ms="1123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="tan_60()[pri:-3, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:36 IST" name="tan_60" finished-at="2026-05-21T20:56:42 IST" duration-ms="5584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tan_60 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:42 IST" name="clearcal" finished-at="2026-05-21T20:56:43 IST" duration-ms="1129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="sin_1_90()[pri:-2, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:43 IST" name="sin_1_90" finished-at="2026-05-21T20:56:48 IST" duration-ms="4605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sin_1_90 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:48 IST" name="clearcal" finished-at="2026-05-21T20:56:49 IST" duration-ms="1109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="cos_1_30()[pri:-1, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:49 IST" name="cos_1_30" finished-at="2026-05-21T20:56:55 IST" duration-ms="5679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cos_1_30 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:55 IST" name="clearcal" finished-at="2026-05-21T20:56:56 IST" duration-ms="1111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="status_of_website()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:56 IST" name="status_of_website" finished-at="2026-05-21T20:56:56 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- status_of_website -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:56 IST" name="clearcal" finished-at="2026-05-21T20:56:57 IST" duration-ms="1126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="tan_1_45()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:56:57 IST" name="tan_1_45" finished-at="2026-05-21T20:57:02 IST" duration-ms="5675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tan_1_45 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:02 IST" name="clearcal" finished-at="2026-05-21T20:57:04 IST" duration-ms="1173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="pi_value()[pri:1, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:04 IST" name="pi_value" finished-at="2026-05-21T20:57:06 IST" duration-ms="2286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pi_value -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:06 IST" name="clearcal" finished-at="2026-05-21T20:57:07 IST" duration-ms="1074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="e_ruler()[pri:2, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:07 IST" name="e_ruler" finished-at="2026-05-21T20:57:09 IST" duration-ms="2264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- e_ruler -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:09 IST" name="clearcal" finished-at="2026-05-21T20:57:10 IST" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="power_of_10()[pri:3, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:10 IST" name="power_of_10" finished-at="2026-05-21T20:57:14 IST" duration-ms="3471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- power_of_10 -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:14 IST" name="clearcal" finished-at="2026-05-21T20:57:15 IST" duration-ms="1160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="e_power()[pri:4, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:15 IST" name="e_power" finished-at="2026-05-21T20:57:18 IST" duration-ms="3441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- e_power -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:18 IST" name="clearcal" finished-at="2026-05-21T20:57:20 IST" duration-ms="1155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="square()[pri:5, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:20 IST" name="square" finished-at="2026-05-21T20:57:23 IST" duration-ms="3429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- square -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:23 IST" name="clearcal" finished-at="2026-05-21T20:57:24 IST" duration-ms="1093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="cube()[pri:6, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:24 IST" name="cube" finished-at="2026-05-21T20:57:28 IST" duration-ms="3412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cube -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:28 IST" name="clearcal" finished-at="2026-05-21T20:57:29 IST" duration-ms="1145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="x_to_power_of_y()[pri:7, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:29 IST" name="x_to_power_of_y" finished-at="2026-05-21T20:57:36 IST" duration-ms="6910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- x_to_power_of_y -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:36 IST" name="clearcal" finished-at="2026-05-21T20:57:37 IST" duration-ms="1115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="log()[pri:8, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:37 IST" name="log" finished-at="2026-05-21T20:57:43 IST" duration-ms="5801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:43 IST" name="clearcal" finished-at="2026-05-21T20:57:44 IST" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="ln()[pri:9, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:44 IST" name="ln" finished-at="2026-05-21T20:57:48 IST" duration-ms="4516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ln -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:48 IST" name="clearcal" finished-at="2026-05-21T20:57:49 IST" duration-ms="1108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="square_root()[pri:10, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:49 IST" name="square_root" finished-at="2026-05-21T20:57:55 IST" duration-ms="5925" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- square_root -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:55 IST" name="clearcal" finished-at="2026-05-21T20:57:56 IST" duration-ms="1125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="squareroot_three_time()[pri:11, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:57:56 IST" name="squareroot_three_time" finished-at="2026-05-21T20:58:01 IST" duration-ms="4522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- squareroot_three_time -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:01 IST" name="clearcal" finished-at="2026-05-21T20:58:02 IST" duration-ms="1126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="xsqaureroot_ytimes()[pri:12, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:02 IST" name="xsqaureroot_ytimes" finished-at="2026-05-21T20:58:08 IST" duration-ms="5751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- xsqaureroot_ytimes -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:08 IST" name="clearcal" finished-at="2026-05-21T20:58:09 IST" duration-ms="1205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="n_factorial()[pri:13, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:09 IST" name="n_factorial" finished-at="2026-05-21T20:58:12 IST" duration-ms="3366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- n_factorial -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:12 IST" name="clearcal" finished-at="2026-05-21T20:58:13 IST" duration-ms="1130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="percentage()[pri:14, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:13 IST" name="percentage" finished-at="2026-05-21T20:58:19 IST" duration-ms="5827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- percentage -->
+        <test-method is-config="true" signature="clearcal()[pri:0, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:19 IST" name="clearcal" finished-at="2026-05-21T20:58:20 IST" duration-ms="1204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearcal -->
+        <test-method signature="_1_by_x()[pri:15, instance:com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627]" started-at="2026-05-21T20:58:20 IST" name="_1_by_x" finished-at="2026-05-21T20:58:25 IST" duration-ms="4535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- _1_by_x -->
+      </class> <!-- com.calculator.automation.calculator.net_testing.Trignometric_Calculations -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

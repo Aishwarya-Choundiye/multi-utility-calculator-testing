@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.calculator.automation.calculator.net_testing.footer">
+        <methods>
+          <include name="close_browser"/>
+          <include name="footer_links"/>
+          <include name="launching_Website"/>
+        </methods>
+      </class> <!-- com.calculator.automation.calculator.net_testing.footer -->
+      <class name="com.calculator.automation.calculator.net_testing.search_and_signin">
+        <methods>
+          <include name="close_browser"/>
+          <include name="searchbutton"/>
+          <include name="sign"/>
+          <include name="status_of_website"/>
+          <include name="launching_Website"/>
+        </methods>
+      </class> <!-- com.calculator.automation.calculator.net_testing.search_and_signin -->
+      <class name="com.calculator.automation.calculator.net_testing.calculators_links">
+        <methods>
+          <include name="close_browser"/>
+          <include name="launching_Website"/>
+          <include name="cal_link"/>
+        </methods>
+      </class> <!-- com.calculator.automation.calculator.net_testing.calculators_links -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

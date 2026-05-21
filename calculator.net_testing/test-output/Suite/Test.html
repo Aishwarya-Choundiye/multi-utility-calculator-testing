@@ -1,0 +1,245 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>33/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu May 21 20:55:38 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>304 seconds (304084 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.cube()'><b>cube</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>3</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.cos_45()'><b>cos_45</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.ln()'><b>ln</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>4</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.footer.status_of_website()'><b>status_of_website</b><br>Test class: com.calculator.automation.calculator.net_testing.footer</td>
+<td></td>
+<td>0</td>
+<td>com.calculator.automation.calculator.net_testing.footer@682b2fa</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.search_and_signin.status_of_website()'><b>status_of_website</b><br>Test class: com.calculator.automation.calculator.net_testing.search_and_signin</td>
+<td></td>
+<td>0</td>
+<td>com.calculator.automation.calculator.net_testing.search_and_signin@217ed35e</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.sin_1_90()'><b>sin_1_90</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>4</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Arithmetic_Calculations.status_of_website()'><b>status_of_website</b><br>Test class: com.calculator.automation.calculator.net_testing.Arithmetic_Calculations</td>
+<td></td>
+<td>0</td>
+<td>com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.status_of_website()'><b>status_of_website</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>0</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.n_factorial()'><b>n_factorial</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>3</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.calculators_links.cal_link()'><b>cal_link</b><br>Test class: com.calculator.automation.calculator.net_testing.calculators_links</td>
+<td></td>
+<td>122</td>
+<td>com.calculator.automation.calculator.net_testing.calculators_links@139982de</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.tan_1_45()'><b>tan_1_45</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.footer.footer_links()'><b>footer_links</b><br>Test class: com.calculator.automation.calculator.net_testing.footer</td>
+<td></td>
+<td>13</td>
+<td>com.calculator.automation.calculator.net_testing.footer@682b2fa</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.pi_value()'><b>pi_value</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>2</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.squareroot_three_time()'><b>squareroot_three_time</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>4</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.xsqaureroot_ytimes()'><b>xsqaureroot_ytimes</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Arithmetic_Calculations.division()'><b>division</b><br>Test class: com.calculator.automation.calculator.net_testing.Arithmetic_Calculations</td>
+<td></td>
+<td>14</td>
+<td>com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.power_of_10()'><b>power_of_10</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>3</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.percentage()'><b>percentage</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.square()'><b>square</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>3</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Arithmetic_Calculations.multiply_op()'><b>multiply_op</b><br>Test class: com.calculator.automation.calculator.net_testing.Arithmetic_Calculations</td>
+<td></td>
+<td>15</td>
+<td>com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations._1_by_x()'><b>_1_by_x</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>4</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.e_ruler()'><b>e_ruler</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>2</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.calculators_links.status_of_website()'><b>status_of_website</b><br>Test class: com.calculator.automation.calculator.net_testing.calculators_links</td>
+<td></td>
+<td>0</td>
+<td>com.calculator.automation.calculator.net_testing.calculators_links@139982de</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.cos_1_30()'><b>cos_1_30</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.e_power()'><b>e_power</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>3</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.square_root()'><b>square_root</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.log()'><b>log</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.sin_30()'><b>sin_30</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Set_up.status_of_website()'><b>status_of_website</b><br>Test class: com.calculator.automation.calculator.net_testing.Set_up</td>
+<td></td>
+<td>0</td>
+<td>com.calculator.automation.calculator.net_testing.Set_up@6a78afa0</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Arithmetic_Calculations.minus_op()'><b>minus_op</b><br>Test class: com.calculator.automation.calculator.net_testing.Arithmetic_Calculations</td>
+<td></td>
+<td>9</td>
+<td>com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Arithmetic_Calculations.plus()'><b>plus</b><br>Test class: com.calculator.automation.calculator.net_testing.Arithmetic_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Arithmetic_Calculations@6989da5e</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.x_to_power_of_y()'><b>x_to_power_of_y</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>6</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+<tr>
+<td title='com.calculator.automation.calculator.net_testing.Trignometric_Calculations.tan_60()'><b>tan_60</b><br>Test class: com.calculator.automation.calculator.net_testing.Trignometric_Calculations</td>
+<td></td>
+<td>5</td>
+<td>com.calculator.automation.calculator.net_testing.Trignometric_Calculations@385c9627</td></tr>
+</table><p>
+</body>
+</html>
